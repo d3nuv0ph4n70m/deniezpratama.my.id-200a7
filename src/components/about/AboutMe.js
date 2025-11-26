@@ -17,23 +17,19 @@ Dengan semangat belajar tinggi, saya bertekad untuk berkembang dan menjadi priba
       <div className="w-full md:w-1/2 p-6">
         <ul className="flex flex-col gap-1">
           <li className="aboutRightLi">
-            <span className="aboutRightLiSpan">Umur :</span>
+            <span className="aboutRightLiSpan">Umur:</span>
             16
           </li>
           <li className="aboutRightLi">
-            <span className="aboutRightLiSpan">Tempat Tinggal,Lahir :</span>
-            Cirebon, 06 Desember 2009
-          </li>
-                    <li className="aboutRightLi">
-            <span className="aboutRightLiSpan">Sekolah :</span>
+            <span className="aboutRightLiSpan">Sekolah:</span>
             Smk Karya Nasional Sindangwangi
           </li>
           <li className="aboutRightLi">
-            <span className="aboutRightLiSpan">Pekerjaan :</span>
+            <span className="aboutRightLiSpan">Pekerjaan:</span>
             Freelance
           </li>
           <li className="aboutRightLi">
-            <span className="aboutRightLiSpan">Alamat :</span>
+            <span className="aboutRightLiSpan">Alamat:</span>
             Kabupaten. Cirebon, Kecamatan. Dukupuntang, Desa. Cikalahang, RT 01/RW 010
           </li>
         </ul>
