@@ -71,29 +71,29 @@ const Contact = () => {
         <div className="w-full lgl:w-1/2">
           <p className="flex gap-6 justify-between w-full text-lg text-[#ccc] py-4 border-b-[1px] border-b-zinc-800">
             <span className="bg-designColor text-gray-700 text-sm font-titleFont font-medium px-2 rounded-md flex items-center justify-center">
-              Address:
+              Alamat :
             </span>
-            Muscat, Oman
+            Cirebon, Dukupuntang
           </p>
           <p className="flex justify-between w-full text-lg text-[#ccc] py-4 border-b-[1px] border-b-zinc-800">
             <span className="bg-designColor text-gray-700 text-sm font-titleFont font-medium px-2 rounded-md flex items-center justify-center">
-              Phone:
+              Nomor Handphone :
             </span>
-            +968 97859628
+            +62857-2321-9491
           </p>
         </div>
         <div className="w-full lgl:w-1/2">
           <p className="flex justify-between lgl:gap-6 w-full text-lg text-[#ccc] py-4 border-b-[1px] border-b-zinc-800">
             <span className="bg-designColor text-gray-700 text-sm font-titleFont font-medium px-2 rounded-md flex items-center justify-center">
-              Email:
+              Email :
             </span>
-            noor.jsdivs@gmail.com
+            deniezpratama09@gmail.com
           </p>
           <p className="flex justify-between w-full text-lg text-[#ccc] py-4 border-b-[1px] border-b-zinc-800">
             <span className="bg-designColor text-gray-700 text-sm font-titleFont font-medium px-2 rounded-md flex items-center justify-center">
-              Freelance:
+              Pekerjaan :
             </span>
-            Abailable
+            Freelance
           </p>
         </div>
       </div>

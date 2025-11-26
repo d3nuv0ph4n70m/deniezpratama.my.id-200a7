@@ -12,25 +12,20 @@ const Sidenav = () => {
       <SidenavTitle title="P" subTitle="rojects" />
       <ul>
         <li className="sidenavLi">Web Development</li>
-        <li className="sidenavLi">E-commerce</li>
-        <li className="sidenavLi">Chatting Applications</li>
-        <li className="sidenavLi">Portfolio Websites</li>
-        <li className="sidenavLi">Backend Setup</li>
-        <li className="sidenavLi">Amazon Clone</li>
+        <li className="sidenavLi">Uptimer 24/7 Server</li>
+        <li className="sidenavLi">Discord Bot Music</li>
       </ul>
       <SidenavTitle title="L" subTitle="atest Posts" />
       <ul>
-        <li className="sidenavLi">UI & UX Conference at Lviv 2022</li>
-        <li className="sidenavLi">How to become a creative designer</li>
-        <li className="sidenavLi">
-          Designers thoughts about mobile UI templates
-        </li>
-        <li className="sidenavLi">Designer Conference at Florida, USA 2020</li>
+        <li className="sidenavLi">Website By Deniez Pratama</li>
+        <li className="sidenavLi">Website By Deniez Pratama</li>
+        <li className="sidenavLi">Website By Deniez Pratama</li>
+        <li className="sidenavLi">Website By Deniez Pratama</li>
       </ul>
       <SidenavTitle title="R" subTitle="each Me" />
       <ul>
-        <li className="sidenavLi">+968 24769821</li>
-        <li className="sidenavLi">noor.jsdivs@gmail.com</li>
+        <li className="sidenavLi">+62857-2321-9491</li>
+        <li className="sidenavLi">deniezpratama09@gmail.com</li>
       </ul>
     </div>
   );
