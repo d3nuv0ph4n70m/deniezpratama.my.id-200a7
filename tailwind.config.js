@@ -20,7 +20,7 @@ module.exports = {
       colors: {
         bodyColor: "#191919",
         textColor: "rgba(255, 255, 255, 0.85)",
-        designColor: "#edff20",
+        designColor: "#ff2020ff",
         titleRoundBg:
           "linear-gradient(135deg,rgba(120,204,109,.15) 0%,rgba(120,204,109,1%) 100%)",
       },
@@ -36,7 +36,7 @@ module.exports = {
         },
       },
       boxShadow: {
-        greenShadow: "0px 0px 188px -14px rgba(237,255,32,1)",
+        greenShadow: "0px 0px 188px -14px rgba(255, 32, 32, 1)",
         testShwdow: "11px 0px 13px -15px rgba(0,0,0,1)",
       },
     },
